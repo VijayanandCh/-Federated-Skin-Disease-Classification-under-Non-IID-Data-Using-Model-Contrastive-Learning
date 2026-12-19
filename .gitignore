@@ -1,3 +1,7 @@
 # Created by venv
-data/
+/data/
 venv/
+*.pt
+*.pth
+results/
+__pycache__/
