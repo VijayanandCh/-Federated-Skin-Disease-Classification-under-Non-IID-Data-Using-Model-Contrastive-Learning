@@ -161,7 +161,7 @@ if extra_images:
 df["image_path"] = df["image_id"].map(
     lambda image_id: os.path.relpath(
         image_lookup[image_id], BASE_DIR
-    )
+    ).replace("\\", "/")
 )
 
 
